@@ -29,3 +29,9 @@
     border: 1px solid #DCE3EA;
     border-radius: 10px;
 }
+
+#inscricao{
+    display: flex;
+    padding: 10px 20px;
+    flex-direction: column;
+}
