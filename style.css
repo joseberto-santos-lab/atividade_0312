@@ -6,15 +6,26 @@
 .cabecalho{
     display: flex;
     gap: 20px; 
+    justify-content: space-between; 
+    align-items: flex-start;        
+    padding: 10px 20px;
 }
 #palestantes{
     display: flex;
-    gap: 20px;
-
+    padding: 10px 20px;
+    gap: 30px;
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    flex-direction: column;
+    border: 1px solid #DCE3EA;
+    border-radius: 10px;
 }
-.img{
-   display: block;       
-    width: 300px;         
-    height: auto;    
-    margin-bottom: 15px;
+
+#programacao{
+    display: flex;
+    padding: 10px 20px;
+    flex-direction: column;
+    border: 1px solid #DCE3EA;
+    border-radius: 10px;
 }
