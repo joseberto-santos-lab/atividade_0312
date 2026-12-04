@@ -1,0 +1,20 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.cabecalho{
+    display: flex;
+    gap: 20px; 
+}
+#palestantes{
+    display: flex;
+    gap: 20px;
+
+}
+.img{
+   display: block;       
+    width: 300px;         
+    height: auto;    
+    margin-bottom: 15px;
+}
